@@ -1,0 +1,9 @@
+.DS_Store
+
+# Generated video frame exports; keep final media assets instead.
+outputs/mori_kori_video_assets/preview_frames/
+outputs/mori_kori_video_assets/preview30_frames/
+outputs/mori_kori_video_assets/preview60_frames/
+
+# Local generated/source output mirror lives on an external drive.
+outputs

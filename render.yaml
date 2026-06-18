@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: mori-kori-launch-hub
+    runtime: static
+    repo: https://github.com/809540023-lgtm/mori-kori-launch-hub
+    branch: main
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
